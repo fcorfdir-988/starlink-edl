@@ -1,6 +1,6 @@
 # Starlink (SpaceX) prefixes from the official geofeed https://geoip.starlinkisp.net/feed.csv
 # Aggregated, no duplicates. Meant to be used as an External Dynamic List (IP type).
-# IPv6: 220 prefixes
+# IPv6: 223 prefixes
 2401:e320::/36
 2406:2d40::/35
 2406:2d40:2000::/36
@@ -39,7 +39,10 @@
 2406:2d40:c000::/36
 2406:2d40:d000::/37
 2605:59c0::/34
-2605:59c0:4000::/36
+2605:59c0:4000::/37
+2605:59c0:4800::/39
+2605:59c0:4b00::/40
+2605:59c0:4c00::/38
 2605:59c0:5013::/48
 2605:59c0:5019::/48
 2605:59c0:501a::/48
