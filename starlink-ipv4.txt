@@ -1,6 +1,6 @@
 # Starlink (SpaceX) prefixes from the official geofeed https://geoip.starlinkisp.net/feed.csv
 # Aggregated, no duplicates. Meant to be used as an External Dynamic List (IP type).
-# IPv4: 211 prefixes
+# IPv4: 212 prefixes
 9.161.65.0/24
 9.161.66.0/23
 9.161.68.0/24
@@ -20,6 +20,7 @@
 9.246.176.0/20
 9.246.192.0/20
 9.246.208.0/23
+9.252.0.0/23
 14.1.64.0/19
 27.131.248.0/24
 27.131.251.0/24
@@ -171,7 +172,7 @@
 179.65.254.0/24
 179.238.0.0/17
 179.238.128.0/18
-179.238.192.0/21
+179.238.192.0/20
 188.92.248.0/21
 188.95.144.0/23
 192.31.242.0/23
